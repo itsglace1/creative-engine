@@ -1,0 +1,6 @@
+name: CreativeConnector
+version: '${version}'
+
+main: org.runesteel.creativeConnector.CreativeConnector
+api-version: '26.2'
+load: POSTWORLD
